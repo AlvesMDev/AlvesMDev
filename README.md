@@ -49,8 +49,9 @@ Sistema de gerenciamento de estacionamento.
 
 ---
 
+
 <div align="center">
 
-🕷️ *A friendly neighborhood developer.*
+🕷️ *Grandes ideias começam com pequenas linhas de código.*
 
 </div>
