@@ -2,7 +2,10 @@
 <div align="center">
 
   <!-- ANIMAÇÃO DO HOMEM-ARANHA -->
-  <img src="./alvesmdev-spider-animation-v2%202.0.gif" width="100%" />
+<img src="./alvesmdev-spider-animation-v2%202.0.gif"
+     width="100%"
+     height="220"
+     style="object-fit: cover;" />
 
   <br/>
 
