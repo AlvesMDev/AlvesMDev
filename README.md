@@ -37,16 +37,6 @@ Sistema de gerenciamento de estoque e controle financeiro.
 ### 🚗 UrbanPark
 Sistema de gerenciamento de estacionamento.
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=AlvesMDev&show_icons=true&theme=dark&hide_border=true&title_color=E62429&icon_color=E62429" />
-
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlvesMDev&layout=compact&theme=dark&hide_border=true&title_color=E62429" />
-
-</div>
-
 ---
 
 
