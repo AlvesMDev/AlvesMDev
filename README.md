@@ -26,7 +26,7 @@ Olá! Sou estudante de Desenvolvimento de Sistemas, interessado em Engenharia de
 
 Atualmente, estou construindo minha base técnica por meio dos estudos e de projetos práticos, buscando evoluir constantemente como desenvolvedor.
 
-- 🎓 Estudante de Desenvolvimento de Sistemas
+- 🎓 Cursando Desenvolvimento de Sistemas no Senac
 - 💻 Interesse em Engenharia de Software
 - 🌱 Aprimorando meus conhecimentos em C#, .NET e SQL
 - 🧠 Estudando lógica de programação e Programação Orientada a Objetos
